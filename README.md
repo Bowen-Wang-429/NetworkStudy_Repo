@@ -9,15 +9,15 @@ Kidney Recovery after Acute Kidney Injury: RAS Inhibitor Treatment at Discharge
 - Study lead: **To be confirmed** (clinical project contact: Ziad Alahmadi, Nephrology)
 - Study team: **Group 7, Johns Hopkins University — Andrea Lin, Bowen Wang**
 - Study lead forums tag: **[[Lead tag]](https://forums.ohdsi.org/u/[Lead tag])** <!-- TODO: add once the study lead has an OHDSI forums account -->
-- Study start date: **[Month Day, 2026]** <!-- TODO: date protocol development began -->
-- Study end date: **-**
+- Study start date: **[Oct, 2026]** <!-- TODO: date protocol development began -->
+- Study end date: 
 - Protocol: **[In development](Documents/Protocol.Rmd)**
 - Phenotype Development: **Initial ATLAS definitions; AKI concepts informed by [OHDSI Phenotype Library](https://ohdsi.github.io/PhenotypeLibrary/) cohort 269. See [PhenotypeDefinitions](PhenotypeDefinitions/) and [CohortDefinitions](CohortDefinitions/).**
 - Phenotype Evaluation: **Preliminary cohort generation and inclusion-rule review of the combined population; clinical validation pending**
 - Study Analysis Package: **Not yet developed**
 - Data Partners: **JHM_OMOP_NoId (course environment, exploratory only); network partners to be confirmed**
-- Publications: **-**
-- Results explorer: **-**
+- Publications: 
+- Results explorer: 
 
 This study will examine kidney recovery and worsening kidney function after hospitalization for acute kidney injury (AKI) among adults previously treated with a renin–angiotensin system (RAS) inhibitor who have a documented indication for therapy. The initial medication scope includes ACE inhibitors and angiotensin receptor blockers (ARBs). We plan to compare patients whose treatment is continued or resumed at discharge with those whose treatment is stopped or remains held, and to assess kidney outcomes within 90 days after discharge. All definitions are preliminary and require further review before analysis.
 
